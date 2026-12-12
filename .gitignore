@@ -7,3 +7,10 @@ x86/
 *.exe
 *.pdb
 *.user
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# PyCharm
+.idea/workspace.xml

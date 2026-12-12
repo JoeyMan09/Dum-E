@@ -1,11 +1,9 @@
-# ignore app cache folder
-.cache/
-
-# Arduino App Lab generated files
-.cache/
-
-# Python
-__pycache__/
-*.pyc
-.venv/
-.env
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.exe
+*.pdb
+*.user

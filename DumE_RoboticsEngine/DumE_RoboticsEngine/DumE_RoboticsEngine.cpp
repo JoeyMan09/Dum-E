@@ -1,7 +1,12 @@
 #include <iostream>
+#include "Gripper.h"
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    double mm;
+    std::cin >> mm;
+    std::cout << CalculateGripperAngle(mm) << std::endl;
+
+    return 0;
 }
 

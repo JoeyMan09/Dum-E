@@ -17,7 +17,8 @@
 	 int fInd = FindingFirstIndex(mm);
 	 if (fInd == -1) return -1;
 	 int lInd =fInd+1;
-	 double incline = (calibrationPoints[lInd].openingMM - calibrationPoints[fInd].openingMM) / (calibrationPoints[lInd].degrees - calibrationPoints[fInd].degrees);
+	 double incline = (calibrationPoints[lInd].openingMM - calibrationPoints[fInd].openingMM) / 
+					  (calibrationPoints[lInd].degrees - calibrationPoints[fInd].degrees);
 	 double x = ((mm - calibrationPoints[fInd].openingMM) / (incline)) + calibrationPoints[fInd].degrees;
 	 return x;
  }

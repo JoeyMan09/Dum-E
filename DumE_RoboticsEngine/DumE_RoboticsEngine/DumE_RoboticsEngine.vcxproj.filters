@@ -21,9 +21,15 @@
     <ClCompile Include="Gripper.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="RobotArm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Gripper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RobotArm.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

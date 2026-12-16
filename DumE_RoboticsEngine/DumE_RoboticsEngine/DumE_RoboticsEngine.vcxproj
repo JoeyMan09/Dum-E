@@ -125,9 +125,11 @@
   <ItemGroup>
     <ClCompile Include="DumE_RoboticsEngine.cpp" />
     <ClCompile Include="Gripper.cpp" />
+    <ClCompile Include="RobotArm.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Gripper.h" />
+    <ClInclude Include="RobotArm.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
